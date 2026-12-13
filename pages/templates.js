@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Header from '../components/Header';
 
 export default function Templates() {
   return (
@@ -139,34 +140,8 @@ export default function Templates() {
           </p>
         </div>
 
-        <div style={{ textAlign: 'center' }}>
-          <a href="https://3mpwrapp.ca" style={{
-            display: 'inline-block',
-            padding: '1rem 2rem',
-            background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
-            border: '2px solid #667eea',
-            borderRadius: '50px',
-            color: 'white',
-            textDecoration: 'none',
-            fontWeight: 'bold',
-            fontSize: '1.1rem',
-            marginRight: '1rem'
-          }}>
-            Visit 3mpwrapp →
-          </a>
-          <Link href="/reports" style={{
-            padding: '1rem 2rem',
-            background: 'rgba(255,255,255,0.1)',
-            border: '2px solid rgba(255,255,255,0.3)',
-            borderRadius: '50px',
-            color: 'white',
-            textDecoration: 'none',
-            fontWeight: 'bold',
-            fontSize: '1.1rem'
-          }}>
-            View Reports →
-          </Link>
-        </div>
+        <Header active="/templates" />
+
       </div>
     </div>
   );

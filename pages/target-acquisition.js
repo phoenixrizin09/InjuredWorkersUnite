@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import Link from 'next/link';
+import Header from '../components/Header';
 
 export default function TargetAcquisition() {
   const [selectedTarget, setSelectedTarget] = useState(null);
@@ -134,6 +135,7 @@ export default function TargetAcquisition() {
       fontFamily: 'system-ui, -apple-system, sans-serif',
       padding: '2rem'
     }}>
+      <Header active="/target-acquisition" />
       <div style={{ maxWidth: '1400px', margin: '0 auto' }}>
         <Link href="/the-eye" style={{
           display: 'inline-block',

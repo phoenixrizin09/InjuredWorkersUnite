@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Header from '../components/Header';
 
 export default function Memes() {
   return (
@@ -13,15 +14,7 @@ export default function Memes() {
         margin: '0 auto',
         padding: '2rem'
       }}>
-        <Link href="/" style={{
-          display: 'inline-block',
-          color: '#667eea',
-          textDecoration: 'none',
-          marginBottom: '2rem',
-          fontSize: '0.9rem'
-        }}>
-          ← Back to Home
-        </Link>
+        <Header active="/memes" />
 
         <div style={{ textAlign: 'center', marginBottom: '3rem' }}>
           <h1 style={{
@@ -64,41 +57,6 @@ export default function Memes() {
           <p style={{ lineHeight: '1.8', marginBottom: '0' }}>
             Want to use or share a meme? Reach out via the Contact page. Attribution appreciated.
           </p>
-        </div>
-
-        <div style={{
-          display: 'flex',
-          gap: '1rem',
-          justifyContent: 'center',
-          flexWrap: 'wrap',
-          marginTop: '2rem'
-        }}>
-          <a href="https://3mpwrapp.ca" style={{
-            padding: '1rem 2rem',
-            background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
-            border: '2px solid #667eea',
-            borderRadius: '50px',
-            color: 'white',
-            textDecoration: 'none',
-            fontWeight: 'bold',
-            fontSize: '1.1rem',
-            transition: 'all 0.3s'
-          }}>
-            Visit 3mpwrapp →
-          </a>
-          <Link href="/contact" style={{
-            padding: '1rem 2rem',
-            background: 'rgba(255,255,255,0.1)',
-            border: '2px solid rgba(255,255,255,0.3)',
-            borderRadius: '50px',
-            color: 'white',
-            textDecoration: 'none',
-            fontWeight: 'bold',
-            fontSize: '1.1rem',
-            transition: 'all 0.3s'
-          }}>
-            Contact →
-          </Link>
         </div>
 
         <footer style={{

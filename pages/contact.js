@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Header from '../components/Header';
 import { useState } from 'react';
 
 export default function Contact() {
@@ -13,6 +14,8 @@ export default function Contact() {
   return (
     <div style={{ minHeight: '100vh', background: 'linear-gradient(135deg, #1a1a2e 0%, #16213e 100%)', color: 'white', padding: '2rem' }}>
       <div style={{ maxWidth: '800px', margin: '0 auto' }}>
+        <Header active="/contact" />
+
         <Link href="/" style={{ color: '#667eea', textDecoration: 'none', marginBottom: '2rem', display: 'inline-block' }}>
           ← Back to Home
         </Link>

@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Header from '../components/Header';
 
 export default function Home() {
   return (
@@ -35,114 +36,7 @@ export default function Home() {
           A Digital Sanctuary for Injured Workers, Disabled Persons, and Creative Resistance
         </p>
 
-        <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', justifyContent: 'center', marginBottom: '2rem' }}>
-          <Link href="/the-eye" style={{
-            padding: '1rem 2rem',
-            background: 'linear-gradient(135deg, rgba(79, 172, 254, 0.3), rgba(0, 242, 254, 0.3))',
-            border: '2px solid #4facfe',
-            borderRadius: '50px',
-            color: 'white',
-            textDecoration: 'none',
-            fontWeight: 'bold',
-            fontSize: '1.1rem',
-            backdropFilter: 'blur(10px)',
-            boxShadow: '0 0 20px rgba(79, 172, 254, 0.4)',
-            transition: 'all 0.3s'
-          }}>
-            👁️ The EYE
-          </Link>
-          <Link href="/targets" style={{
-            padding: '1rem 2rem',
-            background: 'rgba(255,255,255,0.2)',
-            border: '2px solid white',
-            borderRadius: '50px',
-            color: 'white',
-            textDecoration: 'none',
-            fontWeight: 'bold',
-            fontSize: '1.1rem',
-            backdropFilter: 'blur(10px)'
-          }}>
-            🎯 Targets
-          </Link>
-          <Link href="/memes" style={{
-            padding: '1rem 2rem',
-            background: 'rgba(255,255,255,0.2)',
-            border: '2px solid white',
-            borderRadius: '50px',
-            color: 'white',
-            textDecoration: 'none',
-            fontWeight: 'bold',
-            fontSize: '1.1rem',
-            backdropFilter: 'blur(10px)'
-          }}>
-            🏛️ Memes
-          </Link>
-          <Link href="/reports" style={{
-            padding: '1rem 2rem',
-            background: 'rgba(255,255,255,0.2)',
-            border: '2px solid white',
-            borderRadius: '50px',
-            color: 'white',
-            textDecoration: 'none',
-            fontWeight: 'bold',
-            fontSize: '1.1rem',
-            backdropFilter: 'blur(10px)'
-          }}>
-            📋 Reports
-          </Link>
-          <Link href="/templates" style={{
-            padding: '1rem 2rem',
-            background: 'rgba(255,255,255,0.2)',
-            border: '2px solid white',
-            borderRadius: '50px',
-            color: 'white',
-            textDecoration: 'none',
-            fontWeight: 'bold',
-            fontSize: '1.1rem',
-            backdropFilter: 'blur(10px)'
-          }}>
-            📄 Templates
-          </Link>
-          <Link href="/bills" style={{
-            padding: '1rem 2rem',
-            background: 'rgba(255,255,255,0.2)',
-            border: '2px solid white',
-            borderRadius: '50px',
-            color: 'white',
-            textDecoration: 'none',
-            fontWeight: 'bold',
-            fontSize: '1.1rem',
-            backdropFilter: 'blur(10px)'
-          }}>
-            🏛️ Bills
-          </Link>
-          <Link href="/map" style={{
-            padding: '1rem 2rem',
-            background: 'rgba(255,255,255,0.2)',
-            border: '2px solid white',
-            borderRadius: '50px',
-            color: 'white',
-            textDecoration: 'none',
-            fontWeight: 'bold',
-            fontSize: '1.1rem',
-            backdropFilter: 'blur(10px)'
-          }}>
-            🗺️ Map
-          </Link>
-          <Link href="/contact" style={{
-            padding: '1rem 2rem',
-            background: 'rgba(255,255,255,0.2)',
-            border: '2px solid white',
-            borderRadius: '50px',
-            color: 'white',
-            textDecoration: 'none',
-            fontWeight: 'bold',
-            fontSize: '1.1rem',
-            backdropFilter: 'blur(10px)'
-          }}>
-            📧 Contact
-          </Link>
-        </div>
+        <Header active="/" />
 
         <div style={{
           marginTop: '4rem',

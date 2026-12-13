@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import Link from 'next/link';
+import Header from '../components/Header';
 
 export default function TheEye() {
   const [activeScope, setActiveScope] = useState('provincial');
@@ -233,6 +234,7 @@ export default function TheEye() {
       fontFamily: 'system-ui, -apple-system, sans-serif',
       padding: '2rem'
     }}>
+      <Header active="/the-eye" />
       {/* Header */}
       <div style={{
         maxWidth: '1400px',

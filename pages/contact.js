@@ -12,7 +12,13 @@ export default function Contact() {
   };
 
   return (
-    <div style={{ minHeight: '100vh', background: 'linear-gradient(135deg, #1a1a2e 0%, #16213e 100%)', color: 'white', padding: '2rem' }}>
+    <div style={{
+      minHeight: '100vh',
+      background: 'linear-gradient(135deg, #050505 0%, #001a1a 50%, #050505 100%)',
+      color: '#e0f7fa',
+      fontFamily: 'system-ui, -apple-system, sans-serif',
+      padding: '2rem'
+    }}>
       <div style={{ maxWidth: '800px', margin: '0 auto' }}>
         <Header active="/contact" />
 

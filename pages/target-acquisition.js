@@ -130,8 +130,8 @@ export default function TargetAcquisition() {
   return (
     <div style={{
       minHeight: '100vh',
-      background: 'linear-gradient(135deg, #1a0000 0%, #330000 50%, #1a0000 100%)',
-      color: '#e0e0e0',
+      background: 'linear-gradient(135deg, #050505 0%, #001a1a 50%, #050505 100%)',
+      color: '#e0f7fa',
       fontFamily: 'system-ui, -apple-system, sans-serif',
       padding: '2rem'
     }}>

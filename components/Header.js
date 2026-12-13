@@ -17,13 +17,14 @@ export default function Header({ active }) {
 
   return (
     <nav style={{
-      background: 'rgba(0,0,0,0.35)',
-      padding: '0.85rem 2rem',
-      borderBottom: '1px solid rgba(255,255,255,0.12)',
       position: 'sticky',
       top: 0,
-      zIndex: 50,
-      backdropFilter: 'blur(8px)',
+      zIndex: 9999,
+      background: '#050505',
+      borderBottom: '2px solid #00f2fe',
+      padding: '0.85rem 2rem',
+      backdropFilter: 'blur(12px)',
+      boxShadow: '0 4px 20px rgba(0, 242, 254, 0.15)',
     }}>
       <div style={{ maxWidth: '1200px', margin: '0 auto' }}>
         <div style={{
@@ -33,12 +34,13 @@ export default function Header({ active }) {
           alignItems: 'center',
         }}>
           <Link href="/" style={{
-            color: '#667eea',
+            color: '#39ff14',
             textDecoration: 'none',
             fontWeight: '900',
             fontSize: '1.25rem',
             marginRight: '1rem',
             letterSpacing: '-0.5px',
+            textShadow: '0 0 10px rgba(57, 255, 20, 0.5)',
           }}>
             Uns1L3nc3d Phoenix Rizin
           </Link>
@@ -47,30 +49,33 @@ export default function Header({ active }) {
             return (
               <Link key={item.href} href={item.href} style={{
                 padding: '0.55rem 0.95rem',
-                background: isActive ? 'rgba(102, 126, 234, 0.25)' : 'transparent',
-                border: isActive ? '1px solid #667eea' : '1px solid rgba(255,255,255,0.18)',
+                background: isActive ? 'rgba(57, 255, 20, 0.15)' : 'transparent',
+                border: isActive ? '1px solid #39ff14' : '1px solid rgba(0, 242, 254, 0.3)',
                 borderRadius: '6px',
                 color: isActive ? '#ffffff' : '#b8c2d9',
                 textDecoration: 'none',
                 fontSize: '0.88rem',
                 transition: 'all 0.2s',
                 whiteSpace: 'nowrap',
+                textShadow: isActive ? '0 0 10px rgba(57, 255, 20, 0.6)' : 'none',
               }}>
                 {item.icon} {item.label}
               </Link>
             );
           })}
           <a href="https://3mpwrapp.ca" style={{
+            marginLeft: 'auto',
             padding: '0.55rem 1rem',
-            background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
-            border: '2px solid #667eea',
+            background: 'linear-gradient(135deg, #00f2fe 0%, #39ff14 100%)',
+            border: '2px solid #00f2fe',
             borderRadius: '6px',
-            color: 'white',
+            color: '#000000',
             textDecoration: 'none',
             fontWeight: 'bold',
             fontSize: '0.88rem',
             transition: 'all 0.2s',
             whiteSpace: 'nowrap',
+            boxShadow: '0 0 15px rgba(0, 242, 254, 0.4)',
           }}>
             🔗 3mpwrapp
           </a>
@@ -86,9 +91,9 @@ export default function Header({ active }) {
             <a href="mailto:Injuredworker34@gmail.com" style={{
               padding: '0.55rem 0.95rem',
               background: 'transparent',
-              border: '1px solid rgba(255,255,255,0.18)',
+              border: '1px solid rgba(0, 242, 254, 0.3)',
               borderRadius: '6px',
-              color: '#b8c2d9',
+              color: '#39ff14',
               textDecoration: 'none',
               fontSize: '0.88rem',
               whiteSpace: 'nowrap',
@@ -97,9 +102,9 @@ export default function Header({ active }) {
             <a href="https://mastodon.social/@PhoenixRizin09" target="_blank" rel="noopener noreferrer" style={{
               padding: '0.55rem 0.95rem',
               background: 'transparent',
-              border: '1px solid rgba(255,255,255,0.18)',
+              border: '1px solid rgba(0, 242, 254, 0.3)',
               borderRadius: '6px',
-              color: '#b8c2d9',
+              color: '#00f2fe',
               textDecoration: 'none',
               fontSize: '0.88rem',
               whiteSpace: 'nowrap',
@@ -108,9 +113,9 @@ export default function Header({ active }) {
             <a href="https://bsky.app/profile/phoenixrizin09.bsky.social" target="_blank" rel="noopener noreferrer" style={{
               padding: '0.55rem 0.95rem',
               background: 'transparent',
-              border: '1px solid rgba(255,255,255,0.18)',
+              border: '1px solid rgba(0, 242, 254, 0.3)',
               borderRadius: '6px',
-              color: '#b8c2d9',
+              color: '#00f2fe',
               textDecoration: 'none',
               fontSize: '0.88rem',
               whiteSpace: 'nowrap',
@@ -119,9 +124,9 @@ export default function Header({ active }) {
             <a href="https://x.com/PhoenixRizin09" target="_blank" rel="noopener noreferrer" style={{
               padding: '0.55rem 0.95rem',
               background: 'transparent',
-              border: '1px solid rgba(255,255,255,0.18)',
+              border: '1px solid rgba(0, 242, 254, 0.3)',
               borderRadius: '6px',
-              color: '#b8c2d9',
+              color: '#39ff14',
               textDecoration: 'none',
               fontSize: '0.88rem',
               whiteSpace: 'nowrap',
@@ -130,9 +135,9 @@ export default function Header({ active }) {
             <a href="https://www.facebook.com/share/1ETRebsfJY/" target="_blank" rel="noopener noreferrer" style={{
               padding: '0.55rem 0.95rem',
               background: 'transparent',
-              border: '1px solid rgba(255,255,255,0.18)',
+              border: '1px solid rgba(0, 242, 254, 0.3)',
               borderRadius: '6px',
-              color: '#b8c2d9',
+              color: '#00f2fe',
               textDecoration: 'none',
               fontSize: '0.88rem',
               whiteSpace: 'nowrap',
@@ -141,9 +146,9 @@ export default function Header({ active }) {
             <a href="https://www.instagram.com/phoenixrizin09?jplx=MWVldG5obW05eWtlcQ==" target="_blank" rel="noopener noreferrer" style={{
               padding: '0.55rem 0.95rem',
               background: 'transparent',
-              border: '1px solid rgba(255,255,255,0.18)',
+              border: '1px solid rgba(0, 242, 254, 0.3)',
               borderRadius: '6px',
-              color: '#b8c2d9',
+              color: '#39ff14',
               textDecoration: 'none',
               fontSize: '0.88rem',
               whiteSpace: 'nowrap',

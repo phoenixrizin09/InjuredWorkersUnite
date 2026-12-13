@@ -5,9 +5,9 @@ export default function Memes() {
   return (
     <div style={{
       minHeight: '100vh',
-      background: '#0a0a0a',
-      color: '#fff',
-      fontFamily: 'system-ui, -apple-system, sans-serif'
+      background: '#050505',
+      color: '#e0f7fa',
+      fontFamily: 'system-ui, -apple-system, sans-serif',
     }}>
       <div style={{
         maxWidth: '1200px',

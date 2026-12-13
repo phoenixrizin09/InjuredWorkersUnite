@@ -5,8 +5,8 @@ export default function Bills() {
   return (
     <div style={{
       minHeight: '100vh',
-      background: 'linear-gradient(135deg, #4a148c 0%, #1a237e 100%)',
-      color: '#fff',
+      background: 'linear-gradient(135deg, #050505 0%, #001a1a 50%, #050505 100%)',
+      color: '#e0f7fa',
       fontFamily: 'system-ui, -apple-system, sans-serif',
       padding: '2rem'
     }}>

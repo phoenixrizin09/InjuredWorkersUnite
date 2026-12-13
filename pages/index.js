@@ -102,7 +102,7 @@ export default function Home() {
           fontSize: '0.9rem',
           opacity: 0.8
         }}>
-          <p><strong>3mpwrapp User Bases:</strong> Injured Workers • Persons with Disabilities • Indigenous Peoples • Families • Veterans • Seniors • The Public • Allies • Advocates • WSIB/WSIAT Claimants • Creative Resistance</p>
+          <p><strong>3mpwrapp User Bases:</strong> Injured Workers • Persons with Disabilities • Indigenous Peoples • Families • Veterans • Seniors • The Public • Allies • Advocates • Creative Resistance</p>
           <p>All sections of this site connect back to 3mpwrapp and the fight for justice, accountability, and accessibility.</p>
         </div>
       </div>

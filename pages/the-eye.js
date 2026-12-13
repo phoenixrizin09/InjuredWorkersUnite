@@ -22,7 +22,9 @@ export default function TheEye() {
     { id: 'flywheels', name: 'Flywheels', icon: '🌀' },
     { id: 'exposures', name: 'Exposures', icon: '⚠️' },
     { id: 'accountability', name: 'Accountability', icon: '⚖️' },
-    { id: 'accessibility', name: 'Accessibility', icon: '♿' }
+    { id: 'accessibility', name: 'Accessibility', icon: '♿' },
+    { id: 'accommodations', name: 'Accommodations', icon: '🛋️' },
+    { id: 'social-justice', name: 'Social Justice', icon: '✊' }
   ];
 
   const capabilities = [
@@ -272,21 +274,21 @@ export default function TheEye() {
             WebkitTextFillColor: 'transparent',
             backgroundClip: 'text'
           }}>
-            Uns1L3nc3d Phoenix Rizin
+            👁️ The Eye
           </h1>
           <p style={{
             fontSize: '1.2rem',
             color: '#888',
             marginBottom: '0.5rem'
           }}>
-            Global Investigator AI
+            3mpwrapp Daily Watch • All User Bases
           </p>
           <p style={{
             fontSize: '0.9rem',
             color: '#666',
             fontStyle: 'italic'
           }}>
-            The All-Seeing Strategist • Your Oracle • Competitive Advantage
+            Overseeing injustices · corruption · lack of accountability · accessibility · accommodations · social justice
           </p>
         </div>
 

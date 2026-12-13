@@ -89,7 +89,8 @@ export default function About() {
             At the end of the day, we are all one moment away from life-altering circumstances.
           </p>
           <p style={{ color: '#b8c2d9', lineHeight: '1.9', marginBottom: '1rem', textAlign: 'left' }}>
-            Every person in every 3mpwrapp user base — injured workers, disability advocates, seniors,
+            Every person in every 3mpwrapp user base — injured workers, persons with disabilities,
+            Indigenous peoples, families, veterans, seniors, the public, allies, advocates,
             WSIB/WSIAT claimants, creative resistance — deserves way better.
           </p>
           <div style={{

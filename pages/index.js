@@ -54,8 +54,9 @@ export default function Home() {
           </p>
           <p style={{ lineHeight: '1.8', marginBottom: '1.5rem' }}>
             This site is my personal activism hub — the creative & awareness extension of 3mpwrapp — encompassing
-            every 3mpwrapp user base: injured workers, disability advocates, seniors, WSIB/WSIAT claimants, and
-            everyone fighting for justice, accountability, and accessibility.
+            every 3mpwrapp user base: injured workers, persons with disabilities, Indigenous peoples, families,
+            veterans, seniors, the public, allies, advocates, and WSIB/WSIAT claimants — everyone fighting for
+            justice, accountability, and accessibility.
           </p>
           <a href="https://3mpwrapp.ca" style={{
             display: 'inline-block',
@@ -101,7 +102,7 @@ export default function Home() {
           fontSize: '0.9rem',
           opacity: 0.8
         }}>
-          <p><strong>3mpwrapp User Bases:</strong> Injured Workers • Disability Advocates • Seniors • WSIB/WSIAT Claimants • Creative Resistance</p>
+          <p><strong>3mpwrapp User Bases:</strong> Injured Workers • Persons with Disabilities • Indigenous Peoples • Families • Veterans • Seniors • The Public • Allies • Advocates • WSIB/WSIAT Claimants • Creative Resistance</p>
           <p>All sections of this site connect back to 3mpwrapp and the fight for justice, accountability, and accessibility.</p>
         </div>
       </div>

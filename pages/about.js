@@ -112,6 +112,21 @@ export default function About() {
 
         <div style={{ marginBottom: '3rem' }}>
           <h2 style={{ color: '#7b1fa2', marginTop: 0, fontSize: '1.5rem', marginBottom: '1rem' }}>
+            🗣️ Breaking the Silence
+          </h2>
+          <p style={{ color: '#b8c2d9', lineHeight: '1.9', marginBottom: '1rem', textAlign: 'left' }}>
+            As a disabled injured worker, I shut down. People didn't listen. I didn't feel heard.
+            But I can no longer remain silent.
+          </p>
+          <p style={{ color: '#b8c2d9', lineHeight: '1.9', marginBottom: '1rem', textAlign: 'left' }}>
+            I'm using the tools I learned at <strong>New Directions Speakers School</strong> —
+            channeling them through 3mpwrapp, finding my voice, speaking up. This site is that voice.
+            Not asking permission. Not waiting to be heard. Speaking.
+          </p>
+        </div>
+
+        <div style={{ marginBottom: '3rem' }}>
+          <h2 style={{ color: '#7b1fa2', marginTop: 0, fontSize: '1.5rem', marginBottom: '1rem' }}>
             🎨 Why Memes Matter
           </h2>
           <p style={{ color: '#b8c2d9', lineHeight: '1.9', marginBottom: '1rem', textAlign: 'left' }}>

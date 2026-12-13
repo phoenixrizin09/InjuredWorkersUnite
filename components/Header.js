@@ -61,7 +61,6 @@ export default function Header({ active }) {
             );
           })}
           <a href="https://3mpwrapp.ca" style={{
-            marginLeft: 'auto',
             padding: '0.55rem 1rem',
             background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
             border: '2px solid #667eea',
@@ -75,6 +74,82 @@ export default function Header({ active }) {
           }}>
             🔗 3mpwrapp
           </a>
+
+          <div style={{
+            display: 'flex',
+            gap: '0.5rem',
+            alignItems: 'center',
+            borderLeft: '1px solid rgba(255,255,255,0.15)',
+            paddingLeft: '1rem',
+            marginLeft: '1rem',
+          }}>
+            <a href="mailto:Injuredworker34@gmail.com" style={{
+              padding: '0.55rem 0.95rem',
+              background: 'transparent',
+              border: '1px solid rgba(255,255,255,0.18)',
+              borderRadius: '6px',
+              color: '#b8c2d9',
+              textDecoration: 'none',
+              fontSize: '0.88rem',
+              whiteSpace: 'nowrap',
+              transition: 'all 0.2s',
+            }}>✉️</a>
+            <a href="https://mastodon.social/@PhoenixRizin09" target="_blank" rel="noopener noreferrer" style={{
+              padding: '0.55rem 0.95rem',
+              background: 'transparent',
+              border: '1px solid rgba(255,255,255,0.18)',
+              borderRadius: '6px',
+              color: '#b8c2d9',
+              textDecoration: 'none',
+              fontSize: '0.88rem',
+              whiteSpace: 'nowrap',
+              transition: 'all 0.2s',
+            }}>🐘</a>
+            <a href="https://bsky.app/profile/phoenixrizin09.bsky.social" target="_blank" rel="noopener noreferrer" style={{
+              padding: '0.55rem 0.95rem',
+              background: 'transparent',
+              border: '1px solid rgba(255,255,255,0.18)',
+              borderRadius: '6px',
+              color: '#b8c2d9',
+              textDecoration: 'none',
+              fontSize: '0.88rem',
+              whiteSpace: 'nowrap',
+              transition: 'all 0.2s',
+            }}>🦋</a>
+            <a href="https://x.com/PhoenixRizin09" target="_blank" rel="noopener noreferrer" style={{
+              padding: '0.55rem 0.95rem',
+              background: 'transparent',
+              border: '1px solid rgba(255,255,255,0.18)',
+              borderRadius: '6px',
+              color: '#b8c2d9',
+              textDecoration: 'none',
+              fontSize: '0.88rem',
+              whiteSpace: 'nowrap',
+              transition: 'all 0.2s',
+            }}>𝕏</a>
+            <a href="https://www.facebook.com/share/1ETRebsfJY/" target="_blank" rel="noopener noreferrer" style={{
+              padding: '0.55rem 0.95rem',
+              background: 'transparent',
+              border: '1px solid rgba(255,255,255,0.18)',
+              borderRadius: '6px',
+              color: '#b8c2d9',
+              textDecoration: 'none',
+              fontSize: '0.88rem',
+              whiteSpace: 'nowrap',
+              transition: 'all 0.2s',
+            }}>📘</a>
+            <a href="https://www.instagram.com/phoenixrizin09?jplx=MWVldG5obW05eWtlcQ==" target="_blank" rel="noopener noreferrer" style={{
+              padding: '0.55rem 0.95rem',
+              background: 'transparent',
+              border: '1px solid rgba(255,255,255,0.18)',
+              borderRadius: '6px',
+              color: '#b8c2d9',
+              textDecoration: 'none',
+              fontSize: '0.88rem',
+              whiteSpace: 'nowrap',
+              transition: 'all 0.2s',
+            }}>📷</a>
+          </div>
         </div>
       </div>
     </nav>

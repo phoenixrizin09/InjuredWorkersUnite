@@ -24,126 +24,152 @@ export default function About() {
             WebkitTextFillColor: 'transparent',
             backgroundClip: 'text',
           }}>
-            About
+            About Uns1L3nc3d Phoenix Rizin
           </h1>
           <p style={{ fontSize: '1.1rem', opacity: 0.9, marginBottom: '0.5rem' }}>
-            Uns1L3nc3d Phoenix Rizin — creative & awareness extension of 3mpwrapp
+            The creative & awareness extension of 3mpwrapp
           </p>
-          <p style={{ fontSize: '0.9rem', color: '#b8c2d9', fontStyle: 'italic' }}>
-            Page under construction — your answers will fill it in
+          <p style={{ fontSize: '0.9rem', color: '#b8c2d9', fontStyle: 'italic', fontWeight: 'bold' }}>
+            One moment. That's all it took.
           </p>
         </div>
 
-        <div style={{
-          background: 'rgba(255,255,255,0.04)',
-          border: '1px solid rgba(255,255,255,0.15)',
-          borderRadius: '15px',
-          padding: '2rem',
-          marginBottom: '2rem',
-        }}>
+        <div style={{ marginBottom: '3rem' }}>
           <h2 style={{ color: '#7b1fa2', marginTop: 0, fontSize: '1.5rem', marginBottom: '1rem' }}>
-            My Story — Uns1L3nc3d Phoenix Rizin
+            🩹 What Happened
           </h2>
-
-          <h3 style={{ color: '#667eea', marginBottom: '0.75rem', fontSize: '1.2rem' }}>
-            🩹 My Personal Journey
-          </h3>
           <p style={{ color: '#b8c2d9', lineHeight: '1.9', marginBottom: '1rem', textAlign: 'left' }}>
             I was a PSW (Personal Support Worker). It was my passion — I gave it my everything. I loved being
             with my clients and advocating for them. Nursing school was in my books; my goal was to become a
-            nurse. Then, in one moment, I was severely injured from my neck to my tailbone. My mobility became
-            limited. My entire life changed that day. Becoming an injured worker was never in my plan.
+            nurse.
           </p>
           <p style={{ color: '#b8c2d9', lineHeight: '1.9', marginBottom: '1rem', textAlign: 'left' }}>
-            It will be 6 years in February 2027. This unknown, foreign life has been a roller coaster — a
-            nightmare that never ends. Not only adjusting to a new life, to accommodations and limitations, to
-            rehabilitation, but also advocating for myself for the help I truly need in order to continue. I was
-            unable to continue my return-to-work plan. I was deemed to have reached MMR — Max Medical
-            Recovery. Everything got cut off: no treatments, zero payments. Despite all the denials, I'm still
-            pushing my way through life.
+            Then, <strong>in one moment</strong>, I was severely injured from my neck to my tailbone. My mobility
+            became limited. My entire life changed that day. Becoming an injured worker was never in my plan.
+          </p>
+          <p style={{ color: '#b8c2d9', lineHeight: '1.9', marginBottom: '1rem', textAlign: 'left' }}>
+            It will be <strong>6 years in February 2027</strong>. This unknown, foreign life has been a roller
+            coaster — a nightmare that never ends. Adjusting to a new life, to accommodations and limitations,
+            to rehabilitation — and on top of that, advocating for myself for the help I truly need to continue.
+          </p>
+          <p style={{ color: '#b8c2d9', lineHeight: '1.9', marginBottom: '1rem', textAlign: 'left' }}>
+            I was unable to continue my return-to-work plan. I was deemed to have reached <strong>MMR</strong> —
+            Max Medical Recovery. Everything got cut off: no treatments, zero payments. Despite all the
+            denials — [X denials, [Y] months without treatment, [Z] appeals — I'm still pushing my way through life.
           </p>
           <p style={{ color: '#b8c2d9', lineHeight: '1.9', marginBottom: '1rem', textAlign: 'left' }}>
             My memes are my creative outlet — funny, satirical, real. <strong>3mpwrapp is my precious</strong>: all
             of my lived experiences, real-time data, turned into accountability and true justice.
           </p>
+        </div>
 
-          <h3 style={{ color: '#667eea', marginBottom: '0.75rem', fontSize: '1.2rem' }}>
-            🏛️ About the Name — Uns1L3nc3d Phoenix Rizin
-          </h3>
+        <div style={{ marginBottom: '3rem' }}>
+          <h2 style={{ color: '#7b1fa2', marginTop: 0, fontSize: '1.5rem', marginBottom: '1rem' }}>
+            🏛️ Why This Site Exists
+          </h2>
           <p style={{ color: '#b8c2d9', lineHeight: '1.9', marginBottom: '1rem', textAlign: 'left' }}>
-            Like the phoenix, we rize from the ashes. Personal advocacy, activism, creative outlet — and the
-            creative & awareness extension of 3mpwrapp. The numerology: <strong>1 + 3 = 4</strong> (stability,
-            foundation) — or read as <strong>13</strong> (transformation). We are unsilenced, and we are rising.
+            <strong>Uns1L3nc3d Phoenix Rizin</strong> — like the phoenix, we rize from the ashes. Personal
+            advocacy, activism, creative outlet — and the creative & awareness extension of 3mpwrapp.
           </p>
+          <p style={{ color: '#b8c2d9', lineHeight: '1.9', marginBottom: '1rem', textAlign: 'left' }}>
+            The numerology: <strong>1 + 3 = 4</strong> (stability, foundation) — or read as <strong>13</strong>
+            (transformation). We are unsilenced, and we are rising.
+          </p>
+        </div>
 
-          <h3 style={{ color: '#667eea', marginBottom: '0.75rem', fontSize: '1.2rem' }}>
-            ⚖️ What I Want Visitors to Understand
-          </h3>
+        <div style={{ marginBottom: '3rem' }}>
+          <h2 style={{ color: '#7b1fa2', marginTop: 0, fontSize: '1.5rem', marginBottom: '1rem' }}>
+            ⚖️ What I Believe
+          </h2>
           <p style={{ color: '#b8c2d9', lineHeight: '1.9', marginBottom: '1rem', textAlign: 'left' }}>
             Justice, accountability, and accessibility must be at the forefront — not stigma, not bashing the
-            most vulnerable. At the end of the day, we are all one moment away from life-altering circumstances.
-            Every person in every 3mpwrapp user base — injured workers, disability advocates, seniors,
-            WSIB/WSIAT claimants, creative resistance — deserves way better. We are all the backbone of our
-            communities, locally, provincially, Canada-wide, worldwide. This is about humanity, bringing us
-            closer together, reconnecting with nature and each other. A world with dignity and compassion.
+            most vulnerable.
           </p>
-
-          <h3 style={{ color: '#667eea', marginBottom: '0.75rem', fontSize: '1.2rem' }}>
-            🎨 My Memes
-          </h3>
+          <p style={{ color: '#b8c2d9', lineHeight: '1.9', marginBottom: '1rem', textAlign: 'left', fontWeight: 'bold' }}>
+            At the end of the day, we are all one moment away from life-altering circumstances.
+          </p>
           <p style={{ color: '#b8c2d9', lineHeight: '1.9', marginBottom: '1rem', textAlign: 'left' }}>
-            My memes are my funny, creative, satirical outlet. They say what words sometimes can't — about the
-            injustice, the resilience, the humour of navigating systems that weren't built for us.
+            Every person in every 3mpwrapp user base — injured workers, disability advocates, seniors,
+            WSIB/WSIAT claimants, creative resistance — deserves way better.
           </p>
+          <div style={{
+            background: 'rgba(255,255,255,0.08)',
+            borderLeft: '4px solid #7b1fa2',
+            padding: '1.5rem',
+            margin: '1.5rem 0',
+            borderRadius: '0 8px 8px 0',
+          }}>
+            <p style={{ color: '#e0e0e0', fontSize: '1.1rem', lineHeight: '1.8', margin: 0, fontStyle: 'italic' }}>
+              "We are all the backbone of our communities — locally, provincially, Canada-wide, worldwide."
+            </p>
+          </div>
+          <p style={{ color: '#b8c2d9', lineHeight: '1.9', marginBottom: '1rem', textAlign: 'left' }}>
+            This is about humanity, bringing us closer together, reconnecting with nature and each other.
+            A world with dignity and compassion. Accessibility, accommodations, accountability, justice —
+            at the forefront, always.
+          </p>
+        </div>
 
-          <h3 style={{ color: '#667eea', marginBottom: '0.75rem', fontSize: '1.2rem' }}>
-            🤝 What I Hope You'll Do
-          </h3>
+        <div style={{ marginBottom: '3rem' }}>
+          <h2 style={{ color: '#7b1fa2', marginTop: 0, fontSize: '1.5rem', marginBottom: '1rem' }}>
+            🎨 Why Memes Matter
+          </h2>
+          <p style={{ color: '#b8c2d9', lineHeight: '1.9', marginBottom: '1rem', textAlign: 'left' }}>
+            My memes are my funny, creative, satirical outlet. They say what words sometimes can't — about
+            the injustice, the resilience, the humour of navigating systems that weren't built for us.
+          </p>
+        </div>
+
+        <div style={{ marginBottom: '3rem' }}>
+          <h2 style={{ color: '#7b1fa2', marginTop: 0, fontSize: '1.5rem', marginBottom: '1rem' }}>
+            🤝 What You Can Do
+          </h2>
           <p style={{ color: '#b8c2d9', lineHeight: '1.9', marginBottom: '1rem', textAlign: 'left' }}>
             Be inspired to take action. Speak up. Join communities and organisations. Help empower each other
             — every single one of us. Actions louder than words, but bigger numbers of people coming together
-            have a big impact that can bring change. We all deserve better.
+            have a big impact that can bring change.
           </p>
-        </div>
-
-        <div style={{
-          background: 'rgba(102, 126, 234, 0.1)',
-          border: '1px solid #667eea',
-          borderRadius: '15px',
-          padding: '1.5rem',
-          marginBottom: '2rem',
-        }}>
-          <h3 style={{ color: '#667eea', marginTop: 0, fontSize: '1.2rem' }}>
-            Connected to 3mpwrapp
-          </h3>
-          <p style={{ color: '#ccc', lineHeight: '1.8', marginBottom: '1rem', fontSize: '0.9rem' }}>
-            Uns1L3nc3d Phoenix Rizin is not a standalone project — it's the creative & awareness extension of
-            <strong>3mpwrapp</strong>, the justice workflow app for injured workers and persons with disabilities.
+          <p style={{ color: '#b8c2d9', lineHeight: '1.9', marginBottom: '1.5rem', textAlign: 'left', fontWeight: 'bold' }}>
+            We all deserve better.
           </p>
-          <a href="https://3mpwrapp.ca" style={{
-            display: 'inline-block',
-            padding: '0.8rem 1.5rem',
-            background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
-            border: '2px solid #667eea',
-            borderRadius: '50px',
-            color: 'white',
-            textDecoration: 'none',
-            fontWeight: 'bold',
-            fontSize: '1rem',
-            transition: 'all 0.3s'
+          <div style={{
+            display: 'flex',
+            gap: '1rem',
+            flexWrap: 'wrap',
+            justifyContent: 'center',
+            marginBottom: '1rem',
           }}>
-            Visit 3mpwrapp →
-          </a>
-        </div>
-
-        <div style={{ textAlign: 'center', marginTop: '2rem' }}>
-          <Link href="/" style={{
-            color: '#667eea',
-            textDecoration: 'none',
-            fontSize: '0.9rem',
-          }}>
-            ← Back to Home
-          </Link>
+            <a href="https://3mpwrapp.ca" style={{
+              padding: '0.8rem 1.5rem',
+              background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+              border: '2px solid #667eea',
+              borderRadius: '8px',
+              color: 'white',
+              textDecoration: 'none',
+              fontWeight: 'bold',
+              fontSize: '0.95rem',
+              transition: 'all 0.2s'
+            }}>
+              🔗 Visit 3mpwrapp
+            </a>
+            <a href="mailto:Injuredworker34@gmail.com" style={{
+              padding: '0.8rem 1.5rem',
+              background: 'transparent',
+              border: '2px solid #667eea',
+              borderRadius: '8px',
+              color: '#667eea',
+              textDecoration: 'none',
+              fontWeight: 'bold',
+              fontSize: '0.95rem',
+              transition: 'all 0.2s'
+            }}>
+              ✉️ Share Your Story
+            </a>
+          </div>
+          <p style={{ color: '#b8c2d9', fontSize: '0.9rem', textAlign: 'left' }}>
+            File an appeal · Contact your MPP · Join a community organisation · Support someone who's been
+            denied. Every action counts.
+          </p>
         </div>
       </div>
     </div>

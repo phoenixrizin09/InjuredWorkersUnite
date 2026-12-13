@@ -31,7 +31,7 @@ export default function Templates() {
             WebkitTextFillColor: 'transparent',
             backgroundClip: 'text'
           }}>
-            Templates
+            Uns1L3nc3d Phoenix Rizin
           </h1>
           <p style={{ fontSize: '1.2rem', opacity: 0.9, marginBottom: '0.5rem' }}>
             Advocacy Templates Connected to 3mpwrapp

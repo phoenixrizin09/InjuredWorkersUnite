@@ -31,7 +31,7 @@ export default function MapPage() {
             WebkitTextFillColor: 'transparent',
             backgroundClip: 'text'
           }}>
-            Map
+            Uns1L3nc3d Phoenix Rizin
           </h1>
           <p style={{ fontSize: '1.2rem', opacity: 0.9, marginBottom: '0.5rem' }}>
             Injured Worker Resources & 3mpwrapp Hubs

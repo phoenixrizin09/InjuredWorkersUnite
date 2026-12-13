@@ -17,7 +17,7 @@ export default function Contact() {
           ← Back to Home
         </Link>
 
-        <h1 style={{ fontSize: '3rem', marginBottom: '1rem' }}>Get In Touch</h1>
+        <h1 style={{ fontSize: '3rem', marginBottom: '1rem' }}>Uns1L3nc3d Phoenix Rizin</h1>
         <p style={{ fontSize: '1.2rem', marginBottom: '3rem', opacity: 0.9 }}>
           Have a story to share? Want to collaborate? Reach out to us.
         </p>

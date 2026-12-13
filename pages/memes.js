@@ -32,7 +32,7 @@ export default function Memes() {
             WebkitBackgroundClip: 'text',
             WebkitTextFillColor: 'transparent'
           }}>
-            🎨 My Memes
+            Uns1L3nc3d Phoenix Rizin
           </h1>
           <p style={{ fontSize: 'clamp(1rem, 2vw, 1.5rem)', maxWidth: '600px', margin: '0 auto 2rem', opacity: 0.9 }}>
             All memes on this site are personally created by me over the years — spanning every 3mpwrapp user base: injured workers, disability advocates, seniors, WSIB/WSIAT claimants, and creative resistance.

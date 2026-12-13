@@ -186,7 +186,7 @@ export default function TheEye() {
         severity: 'info',
         category: 'flywheels',
         title: '3mpwrapp User Base Expansion',
-        description: 'Injured Workers Unite site now connects to all 3mpwrapp user bases — injured workers, disability advocates, seniors, and creative resistance. Flywheel momentum building.',
+        description: 'Uns1L3nc3d Phoenix Rizin now connects to all 3mpwrapp user bases — injured workers, disability advocates, seniors, and creative resistance. Flywheel momentum building.',
         action: 'Continue cross-linking all pages to 3mpwrapp. Add new user base content as it emerges.',
         timestamp: 'today',
         actionButtons: ['Add Content', 'Cross-Link Pages', 'Track Metrics']
@@ -270,7 +270,7 @@ export default function TheEye() {
             WebkitTextFillColor: 'transparent',
             backgroundClip: 'text'
           }}>
-            THE EYE
+            Uns1L3nc3d Phoenix Rizin
           </h1>
           <p style={{
             fontSize: '1.2rem',

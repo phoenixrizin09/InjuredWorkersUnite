@@ -23,7 +23,7 @@ export default function Home() {
           marginBottom: '1rem',
           textShadow: '2px 2px 4px rgba(0,0,0,0.3)'
         }}>
-          INJURED WORKERS UNITE
+          Uns1L3nc3d Phoenix Rizin
         </h1>
 
         <p style={{

@@ -31,7 +31,7 @@ export default function Bills() {
             WebkitTextFillColor: 'transparent',
             backgroundClip: 'text'
           }}>
-            Bills
+            Uns1L3nc3d Phoenix Rizin
           </h1>
           <p style={{ fontSize: '1.2rem', opacity: 0.9, marginBottom: '0.5rem' }}>
             Legislation Tracked by 3mpwrapp

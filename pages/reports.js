@@ -37,7 +37,7 @@ export default function Reports() {
             WebkitTextFillColor: 'transparent',
             backgroundClip: 'text'
           }}>
-            Reports
+            Uns1L3nc3d Phoenix Rizin
           </h1>
           <p style={{ fontSize: '1.2rem', color: '#888', marginBottom: '0.5rem' }}>
             3mpwrapp Activity & Accountability Reports

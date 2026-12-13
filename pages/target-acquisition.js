@@ -153,7 +153,7 @@ export default function TargetAcquisition() {
             marginBottom: '0.5rem',
             color: '#ff4444'
           }}>
-            TARGET ACQUISITION SYSTEM
+            Uns1L3nc3d Phoenix Rizin
           </h1>
           <p style={{ color: '#888', fontSize: '1.1rem' }}>
             Identify. Track. Dismantle. — Targets connected to all 3mpwrapp user bases

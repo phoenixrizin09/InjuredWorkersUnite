@@ -13,6 +13,7 @@ export default function TargetAcquisition() {
         {
           name: 'Manulife Financial',
           threat: 'Critical',
+          userBases: ['Injured Workers', 'Disability Advocates', 'Seniors'],
           evidence: ['AI claim denial rate +34% since 2023', 'Class action in BC ongoing', '$47M lobbying spend 2024'],
           vulnerabilities: ['Stock price sensitive to ESG scores', 'Major government contracts up for renewal', 'CEO speaking at disability rights conference (irony)'],
           actions: ['FOI Package Ready', 'Media Dossier Complete', 'Shareholder Alert Draft', 'Boycott Campaign Kit']
@@ -20,6 +21,7 @@ export default function TargetAcquisition() {
         {
           name: 'Sun Life',
           threat: 'High',
+          userBases: ['Injured Workers', 'Disability Advocates', 'Seniors'],
           evidence: ['Offshore claim assessment centers', 'Pattern of chronic pain denials', 'Undisclosed algorithmic bias'],
           vulnerabilities: ['Pension fund exposure', 'Regulatory investigation BC', 'Brand reputation fragile'],
           actions: ['Regulatory Complaint Ready', 'Pension Fund Alert', 'Media Investigation Kit']
@@ -33,6 +35,7 @@ export default function TargetAcquisition() {
         {
           name: 'WSIB Ontario',
           threat: 'Critical',
+          userBases: ['Injured Workers'],
           evidence: ['Denial rates up 47% for chronic conditions', 'Private adjudicator contracts suspicious', '847 affected workers identified'],
           vulnerabilities: ['Public accountability mechanisms', 'Ombudsman oversight', 'Election year pressure'],
           actions: ['FOI Blitz (23 requests queued)', 'Ombudsman Complaint', 'Media Exposé Ready', 'Political Pressure Campaign']
@@ -40,6 +43,7 @@ export default function TargetAcquisition() {
         {
           name: 'ODSP - Ontario Disability',
           threat: 'High',
+          userBases: ['Disability Advocates', 'Seniors'],
           evidence: ['Adjudicator conflicts of interest', '6 decision-makers with corporate board positions', 'Eligibility tightening detected'],
           vulnerabilities: ['Ethics Commissioner jurisdiction', 'Media attention high', 'Advocacy coalition strong'],
           actions: ['Ethics Investigation', 'Coalition Mobilization', 'Legislative Pressure']
@@ -53,6 +57,7 @@ export default function TargetAcquisition() {
         {
           name: 'Amazon Canada',
           threat: 'High',
+          userBases: ['Injured Workers', 'Creative Resistance'],
           evidence: ['Workplace injury rate 2x industry average', 'Union busting activities documented', 'Worker classification violations'],
           vulnerabilities: ['Brand reputation critical', 'Government contracts pending', 'Holiday shopping season leverage'],
           actions: ['Labour Board Complaints', 'Boycott Campaign', 'Media Investigation', 'Investor Alert']
@@ -60,6 +65,7 @@ export default function TargetAcquisition() {
         {
           name: 'Uber/Lyft',
           threat: 'Critical',
+          userBases: ['Injured Workers', 'Creative Resistance'],
           evidence: ['Worker classification scheme', 'No injury coverage', 'Algorithmic wage theft patterns'],
           vulnerabilities: ['Regulatory pressure mounting', 'Driver organizing accelerating', 'Public opinion shifting'],
           actions: ['Class Action Framework', 'Regulatory Intervention', 'International Coordination']
@@ -73,6 +79,7 @@ export default function TargetAcquisition() {
         {
           name: 'Doug Ford (Ontario Premier)',
           threat: 'Critical',
+          userBases: ['Injured Workers', 'Disability Advocates', 'Seniors'],
           evidence: ['ODSP cuts during inflation', 'WSIB board appointments suspicious', 'Corporate donor influence clear'],
           vulnerabilities: ['Election 2026', 'Poll numbers weak on healthcare', 'Suburban voter concern'],
           actions: ['Opposition Coordination', 'Voter Education Campaign', 'Donation Tracking Public Release']
@@ -86,6 +93,7 @@ export default function TargetAcquisition() {
         {
           name: 'Fraser Institute',
           threat: 'High',
+          userBases: ['Disability Advocates', 'Seniors', 'Injured Workers'],
           evidence: ['Anti-disability program rhetoric', 'Corporate funded think tank', 'Policy influence documented'],
           vulnerabilities: ['Funding sources exposed', 'Academic credibility questioned', 'Public trust low'],
           actions: ['Funding Exposé', 'Counter-Research Publication', 'Media Credibility Campaign']
@@ -148,7 +156,7 @@ export default function TargetAcquisition() {
             TARGET ACQUISITION SYSTEM
           </h1>
           <p style={{ color: '#888', fontSize: '1.1rem' }}>
-            Identify. Track. Dismantle.
+            Identify. Track. Dismantle. — Targets connected to all 3mpwrapp user bases
           </p>
         </div>
 

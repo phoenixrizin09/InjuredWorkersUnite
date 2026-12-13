@@ -10,18 +10,18 @@ export default function TheEye() {
   const [actionLog, setActionLog] = useState([]);
 
   const scopes = [
-    { id: 'provincial', name: 'Provincial', icon: '🏛️' },
-    { id: 'canada', name: 'Canada-Wide', icon: '🍁' },
-    { id: 'global', name: 'Global', icon: '🌍' }
+    { id: 'injured-workers', name: 'Injured Workers', icon: '🩹' },
+    { id: 'disability-advocates', name: 'Disability Advocates', icon: '♿' },
+    { id: 'seniors', name: 'Seniors', icon: '👵' },
+    { id: 'creative-resistance', name: 'Creative Resistance', icon: '🎨' }
   ];
 
   const categories = [
-    { id: 'all', name: 'All Systems', icon: '👁️' },
-    { id: 'disabilities', name: 'Disabilities', icon: '♿' },
-    { id: 'poverty', name: 'Poverty', icon: '💰' },
-    { id: 'homelessness', name: 'Homelessness', icon: '🏠' },
-    { id: 'addictions', name: 'Addictions', icon: '💊' },
-    { id: 'workers', name: 'Injured Workers', icon: '⚠️' }
+    { id: 'all', name: 'All Activity', icon: '👁️' },
+    { id: 'flywheels', name: 'Flywheels', icon: '🌀' },
+    { id: 'exposures', name: 'Exposures', icon: '⚠️' },
+    { id: 'accountability', name: 'Accountability', icon: '⚖️' },
+    { id: 'accessibility', name: 'Accessibility', icon: '♿' }
   ];
 
   const capabilities = [
@@ -112,118 +112,84 @@ export default function TheEye() {
   ];
 
   const mockInsights = {
-    provincial: [
+    'injured-workers': [
       {
         severity: 'critical',
-        category: 'workers',
-        title: 'WSIB Claim Denial Pattern Detected',
-        description: 'Statistical anomaly in claim denials for chronic conditions - 47% increase in last 6 months. Pattern correlates with new adjudicator training program from private contractor "ClaimGuard Systems".',
-        action: 'READY TO DEPLOY: FOI request package for ClaimGuard contract, media exposé template, class action alert to 847 affected workers, social media campaign #WSIBDenialScandal',
+        category: 'exposures',
+        title: 'WSIB Claim Denial Spike Detected',
+        description: '47% increase in chronic condition denials over 6 months. Pattern correlates with new adjudicator training program. 847 affected workers identified across 3mpwrapp injured worker user base.',
+        action: 'Deploy FOI request package for adjudicator contracts, generate media exposé template, alert class action coalition.',
         timestamp: '2 hours ago',
         actionButtons: ['Launch FOI Blitz', 'Notify Affected Workers', 'Generate Media Kit', 'Start Petition']
       },
       {
+        severity: 'high',
+        category: 'accountability',
+        title: 'Employer Retaliation Network',
+        description: '127 employers sharing "problem employee" lists including injured workers who filed claims. RICO-adjacent conspiracy detected across Ontario workplaces.',
+        action: 'Class action framework ready, labour board complaints generated, RCMP criminal complaint drafted.',
+        timestamp: '8 hours ago',
+        actionButtons: ['Launch Class Action', 'Criminal Referral', 'Media Bombshell']
+      }
+    ],
+    'disability-advocates': [
+      {
         severity: 'critical',
-        category: 'disabilities',
+        category: 'accessibility',
         title: 'ODSP Adjudicator Conflict of Interest',
-        description: 'Cross-referenced 23 ODSP decision-makers with corporate board positions at companies that benefit from benefit denials. 6 have direct financial conflicts.',
-        action: 'WEAPON READY: Conflict disclosure violations documented, Ethics Commissioner complaint drafted, journalist contact list prepared',
+        description: '23 ODSP decision-makers cross-referenced with corporate board positions at companies that benefit from benefit denials. 6 have direct financial conflicts.',
+        action: 'Conflict disclosure violations documented, Ethics Commissioner complaint drafted, journalist contact list prepared.',
         timestamp: '3 hours ago',
         actionButtons: ['File Ethics Complaint', 'Alert Media', 'Public Shaming Campaign']
       },
       {
         severity: 'warning',
-        category: 'disabilities',
+        category: 'flywheels',
         title: 'ODSP Policy Change Incoming',
-        description: 'Legislative signals indicate stricter eligibility criteria in Q1 2026. Detected identical language in 3 provinces - coordinated conservative think tank strategy confirmed.',
-        action: 'Strike-First Strategy: Preemptive coalition building recommended. Coalition starter kit ready with 12 disability orgs, pre-written op-eds for 40 media outlets.',
+        description: 'Legislative signals indicate stricter eligibility criteria in Q1 2027. Identical language detected in 3 provinces — coordinated think tank strategy confirmed.',
+        action: 'Preemptive coalition building with 12 disability orgs, pre-written op-eds for 40 media outlets ready.',
         timestamp: '5 hours ago',
         actionButtons: ['Launch Coalition', 'Deploy Counter-Narrative', 'Book Media Blitz']
-      },
-      {
-        severity: 'high',
-        category: 'workers',
-        title: 'Employer Retaliation Network Exposed',
-        description: '127 employers identified sharing "problem employee" lists including injured workers who filed claims. RICO-adjacent conspiracy detected.',
-        action: 'LEGAL NUCLEAR OPTION: Class action framework ready, 412 affected workers identified, labour board complaints generated, criminal complaint to RCMP drafted',
-        timestamp: '8 hours ago',
-        actionButtons: ['Launch Class Action', 'Criminal Referral', 'Media Bombshell']
       }
     ],
-    canada: [
-      {
-        severity: 'critical',
-        category: 'poverty',
-        title: 'Federal Budget Cut Predictions',
-        description: 'AI models predict 15-20% reduction in disability support programs. Finance Minister\'s advisor previously authored austerity blueprint for UK Tory government that devastated disability programs.',
-        action: 'MOBILIZATION READY: National day of action framework, 200+ MP target list with vulnerability scores, pension plan divestment campaign against government bonds, general strike escalation timeline',
-        timestamp: '1 day ago',
-        actionButtons: ['Mass Mobilization', 'Target MPs', 'Economic Pressure', 'Strike Planning']
-      },
-      {
-        severity: 'critical',
-        category: 'workers',
-        title: 'Insurance Industry Cartel Detected',
-        description: 'Top 8 insurance companies coordinating claim denial strategies through private meetings. Anti-competitive behavior violating Competition Act.',
-        action: 'DESTROY THEM: Competition Bureau complaint ready, investor fraud angle identified (misleading shareholders about claim reserves), short-seller information package prepared, viral documentary outline complete',
-        timestamp: '1 day ago',
-        actionButtons: ['File Competition Complaint', 'Alert Short Sellers', 'Documentary Release']
-      },
+    seniors: [
       {
         severity: 'high',
-        category: 'homelessness',
-        title: 'Housing Crisis Acceleration',
-        description: 'Cross-provincial data shows coordinated reduction in affordable housing commitments. Same 4 property developer lobbying firms influencing all 10 provinces.',
-        action: 'CORRUPTION EXPOSED: Lobbying registration violations found in 6 provinces, donation-to-policy-change correlation documented, rent strike coordination toolkit ready',
+        category: 'accessibility',
+        title: 'Elder Care Accessibility Gaps',
+        description: 'Seniors with disabilities facing barriers in long-term care facilities. Accessibility audits show 60% non-compliance with AODA standards.',
+        action: 'Accessibility complaint templates ready, coalition with seniors advocacy groups forming.',
+        timestamp: '1 day ago',
+        actionButtons: ['File Accessibility Complaint', 'Build Coalition', 'Media Alert']
+      },
+      {
+        severity: 'warning',
+        category: 'accountability',
+        title: 'Pension Fund Erosion',
+        description: 'Pension benefits losing purchasing power to inflation. Seniors on fixed incomes disproportionately affected.',
+        action: 'Pension indexation campaign template ready, MP target list with vulnerability scores prepared.',
         timestamp: '2 days ago',
-        actionButtons: ['Expose Corruption', 'Rent Strike Toolkit', 'Target Developers']
-      },
-      {
-        severity: 'high',
-        category: 'addictions',
-        title: 'Safe Supply Program Sabotage',
-        description: 'Identified coordinated media campaign against harm reduction funded by private rehab industry. 23 fake "grassroots" groups traced to same PR firm.',
-        action: 'ASTROTURF EXPOSED: Complete money trail documented, journalist dossier ready, counter-campaign "Follow The Money" launching with recovered users testimonials',
-        timestamp: '3 days ago',
-        actionButtons: ['Expose Fake Groups', 'Launch Counter-Campaign', 'Regulatory Complaints']
+        actionButtons: ['Launch Campaign', 'Target MPs', 'Economic Pressure']
       }
     ],
-    global: [
+    'creative-resistance': [
       {
-        severity: 'critical',
-        category: 'disabilities',
-        title: 'Corporate Automation Impact',
-        description: 'Global pattern: AI-driven claim assessments reducing approval rates by 23%. Same algorithm (developed by US firm "RiskLogic AI") deployed in 47 countries. Algorithm audit reveals racial/disability bias.',
-        action: 'INTERNATIONAL LAWSUIT READY: EU GDPR violations documented, US civil rights violations filed, UN Human Rights Council complaint drafted, coordinated media release in 12 languages',
-        timestamp: '3 days ago',
-        actionButtons: ['File International Lawsuits', 'UN Human Rights Alert', 'Global Media Blitz']
+        severity: 'info',
+        category: 'flywheels',
+        title: 'Meme Gallery Growth',
+        description: 'Personal meme library expanding across all 3mpwrapp user bases. Creative resistance content being shared on social media, driving awareness and engagement.',
+        action: 'Continue creating and sharing memes. Track engagement metrics. Build meme template library for advocates.',
+        timestamp: '1 hour ago',
+        actionButtons: ['Create New Meme', 'Share Gallery', 'Build Template Library']
       },
       {
-        severity: 'critical',
-        category: 'workers',
-        title: 'Gig Economy Rights Erosion',
-        description: 'Coordinated push across G7 nations to reclassify worker protections. Traced to single global strategy firm hired by Uber, Amazon, DoorDash. Internal documents leaked showing playbook.',
-        action: 'LEAK WEAPONIZED: 847-page strategy document shows illegal collusion, antitrust violations in multiple jurisdictions, whistleblower protection secured, simultaneous release to Guardian, NYT, Globe & Mail, Le Monde coordinated',
-        timestamp: '4 days ago',
-        actionButtons: ['Release The Leaks', 'Antitrust Filings', 'Whistleblower Protection']
-      },
-      {
-        severity: 'high',
-        category: 'poverty',
-        title: 'IMF Austerity Blueprint Detected',
-        description: 'IMF document recommends cutting disability programs in 23 countries including Canada. Pattern shows austerity always targets most vulnerable first.',
-        action: 'RESISTANCE COORDINATED: International coalition of 156 disability rights orgs ready to mobilize, IMF protest actions planned in 8 capitals, economic alternative framework published',
-        timestamp: '5 days ago',
-        actionButtons: ['Global Protest Day', 'Alternative Economic Framework', 'Target IMF']
-      },
-      {
-        severity: 'high',
-        category: 'homelessness',
-        title: 'Financialization of Housing - Global Conspiracy',
-        description: 'BlackRock, Vanguard, and State Street own controlling shares in top rental corps across G20. Coordinated rent increases detected using algorithmic price-fixing software.',
-        action: 'ECONOMIC WARFARE: Pension fund divestment campaign targeting $4.2T in assets, tenant union international forming, algorithmic price-fixing antitrust suits ready in 8 countries, squatter rights legal defense network activated',
-        timestamp: '6 days ago',
-        actionButtons: ['Divestment Campaign', 'Tenant Union International', 'Antitrust Barrage']
+        severity: 'info',
+        category: 'flywheels',
+        title: '3mpwrapp User Base Expansion',
+        description: 'Injured Workers Unite site now connects to all 3mpwrapp user bases — injured workers, disability advocates, seniors, and creative resistance. Flywheel momentum building.',
+        action: 'Continue cross-linking all pages to 3mpwrapp. Add new user base content as it emerges.',
+        timestamp: 'today',
+        actionButtons: ['Add Content', 'Cross-Link Pages', 'Track Metrics']
       }
     ]
   };

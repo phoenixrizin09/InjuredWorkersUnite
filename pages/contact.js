@@ -21,6 +21,34 @@ export default function Contact() {
         <p style={{ fontSize: '1.2rem', marginBottom: '3rem', opacity: 0.9 }}>
           Have a story to share? Want to collaborate? Reach out to us.
         </p>
+        <div style={{
+          background: 'rgba(102, 126, 234, 0.1)',
+          border: '1px solid #667eea',
+          borderRadius: '15px',
+          padding: '1.5rem',
+          marginBottom: '2rem'
+        }}>
+          <p style={{ margin: 0, color: '#667eea', fontWeight: 'bold', marginBottom: '0.5rem' }}>🔗 Connected to 3mpwrapp</p>
+          <p style={{ margin: 0, color: '#ccc', fontSize: '0.95rem' }}>
+            This site is the creative & awareness extension of <strong>3mpwrapp</strong> — the justice workflow app
+            for injured workers and persons with disabilities. Every page connects to all 3mpwrapp user bases:
+            injured workers, disability advocates, seniors, and creative resistance.
+          </p>
+          <a href="https://3mpwrapp.ca" style={{
+            display: 'inline-block',
+            marginTop: '1rem',
+            padding: '0.75rem 1.5rem',
+            background: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+            border: '2px solid #667eea',
+            borderRadius: '50px',
+            color: 'white',
+            textDecoration: 'none',
+            fontWeight: 'bold',
+            fontSize: '1rem'
+          }}>
+            Visit 3mpwrapp →
+          </a>
+        </div>
 
         {!submitted ? (
           <form onSubmit={handleSubmit} style={{ background: 'rgba(0,0,0,0.3)', padding: '2rem', borderRadius: '15px' }}>

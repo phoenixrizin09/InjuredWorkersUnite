@@ -19,7 +19,7 @@ export default function Contact() {
       fontFamily: 'system-ui, -apple-system, sans-serif',
       padding: '2rem'
     }}>
-      <div style={{ maxWidth: '800px', margin: '0 auto' }}>
+      <div style={{ maxWidth: '800px', margin: '0 auto' }} id="main-content">
         <Header active="/contact" />
 
         <Link href="/" style={{ color: '#667eea', textDecoration: 'none', marginBottom: '2rem', display: 'inline-block' }}>

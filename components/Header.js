@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import ThemeToggle from './ThemeToggle';
 
 export default function Header({ active }) {
   const navItems = [
@@ -84,10 +85,11 @@ export default function Header({ active }) {
             display: 'flex',
             gap: '0.5rem',
             alignItems: 'center',
-            borderLeft: '1px solid rgba(255,255,255,0.15)',
+            borderLeft: '1px solid rgba(0, 242, 254, 0.15)',
             paddingLeft: '1rem',
             marginLeft: '1rem',
           }}>
+            <ThemeToggle />
             <a href="mailto:Injuredworker34@gmail.com" style={{
               padding: '0.55rem 0.95rem',
               background: 'transparent',

@@ -17,7 +17,7 @@ export default function Home() {
         minHeight: '100vh',
         padding: '2rem',
         textAlign: 'center'
-      }}>
+      }} id="main-content">
         <h1 style={{
           fontSize: 'clamp(2.5rem, 8vw, 5rem)',
           fontWeight: '900',

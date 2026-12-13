@@ -10,7 +10,7 @@ export default function Templates() {
       fontFamily: 'system-ui, -apple-system, sans-serif',
       padding: '2rem'
     }}>
-      <div style={{ maxWidth: '1200px', margin: '0 auto' }}>
+      <div style={{ maxWidth: '1200px', margin: '0 auto' }} id="main-content">
         <Link href="/" style={{
           display: 'inline-block',
           color: '#667eea',

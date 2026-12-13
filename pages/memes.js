@@ -13,7 +13,7 @@ export default function Memes() {
         maxWidth: '1200px',
         margin: '0 auto',
         padding: '2rem'
-      }}>
+      }} id="main-content">
         <Header active="/memes" />
 
         <div style={{ textAlign: 'center', marginBottom: '3rem' }}>

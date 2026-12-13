@@ -242,7 +242,7 @@ export default function TheEye() {
         maxWidth: '1400px',
         margin: '0 auto',
         marginBottom: '3rem'
-      }}>
+      }} id="main-content">
         <Link href="/" style={{
           display: 'inline-block',
           color: '#888',

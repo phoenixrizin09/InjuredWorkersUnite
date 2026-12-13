@@ -12,7 +12,7 @@ export default function About() {
     }}>
       <Header active="/about" />
 
-      <div style={{ maxWidth: '800px', margin: '0 auto' }}>
+      <div style={{ maxWidth: '800px', margin: '0 auto' }} id="main-content">
         <div style={{ textAlign: 'center', marginBottom: '3rem' }}>
           <div style={{ fontSize: '4rem', marginBottom: '0.5rem' }}>ℹ️</div>
           <h1 style={{

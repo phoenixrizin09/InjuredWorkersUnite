@@ -136,7 +136,7 @@ export default function TargetAcquisition() {
       padding: '2rem'
     }}>
       <Header active="/target-acquisition" />
-      <div style={{ maxWidth: '1400px', margin: '0 auto' }}>
+      <div style={{ maxWidth: '1400px', margin: '0 auto' }} id="main-content">
         <Link href="/the-eye" style={{
           display: 'inline-block',
           color: '#ff4444',
